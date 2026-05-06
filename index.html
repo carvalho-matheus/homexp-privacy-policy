@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — HomeXP</title>
+  <style>
+    :root {
+      --primary: #6C63FF;
+      --bg: #0F0E17;
+      --surface: #1C1B2E;
+      --text: #FFFFFE;
+      --muted: #A7A9BE;
+      --border: #2E2C4A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 0 16px 64px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    header {
+      padding: 40px 0 32px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 40px;
+    }
+    .logo { font-size: 28px; font-weight: 800; color: var(--primary); }
+    .subtitle { color: var(--muted); font-size: 14px; margin-top: 4px; }
+    h1 { font-size: 26px; margin-bottom: 6px; }
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 36px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { color: var(--muted); margin-bottom: 14px; }
+    a { color: var(--primary); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    th {
+      background: var(--surface);
+      color: var(--text);
+      font-weight: 600;
+      padding: 10px 14px;
+      text-align: left;
+      border: 1px solid var(--border);
+    }
+    td {
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      vertical-align: top;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--primary);
+      color: var(--primary);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    ul { color: var(--muted); padding-left: 20px; margin-bottom: 14px; }
+    li { margin-bottom: 6px; }
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 12px;
+    }
+    .contact-card strong { color: var(--text); }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">🏠 HomeXP</div>
+      <div class="subtitle">Aplicativo de gamificação de tarefas domésticas</div>
+    </header>
+
+    <h1>Política de Privacidade</h1>
+    <p><span class="badge">Última atualização: 06 de maio de 2026</span></p>
+
+    <h2>1. Quem somos</h2>
+    <p>
+      HomeXP é um aplicativo de gamificação de tarefas domésticas desenvolvido por
+      <strong>Matheus Carvalho</strong>.<br />
+      Contato: <a href="mailto:matheuscarvalho.edu@gmail.com">matheuscarvalho.edu@gmail.com</a>
+    </p>
+
+    <h2>2. Dados coletados</h2>
+    <p>Coletamos apenas os dados necessários para o funcionamento do aplicativo:</p>
+    <table>
+      <tr>
+        <th>Dado</th>
+        <th>Finalidade</th>
+        <th>Obrigatório</th>
+      </tr>
+      <tr>
+        <td>Nome</td>
+        <td>Exibição no perfil e ranking do grupo</td>
+        <td>Sim</td>
+      </tr>
+      <tr>
+        <td>E-mail</td>
+        <td>Autenticação e identificação da conta</td>
+        <td>Sim</td>
+      </tr>
+      <tr>
+        <td>Senha</td>
+        <td>Autenticação (armazenada como hash bcrypt, nunca em texto puro)</td>
+        <td>Sim</td>
+      </tr>
+      <tr>
+        <td>Avatar escolhido</td>
+        <td>Personalização do perfil</td>
+        <td>Não</td>
+      </tr>
+      <tr>
+        <td>Token de notificação (Expo Push Token)</td>
+        <td>Envio de notificações push sobre tarefas concluídas</td>
+        <td>Não</td>
+      </tr>
+      <tr>
+        <td>Histórico de tarefas</td>
+        <td>Cálculo de XP, streak e ranking dentro do grupo</td>
+        <td>Sim</td>
+      </tr>
+    </table>
+    <p>
+      Não coletamos: localização, contatos, câmera, microfone, dados de pagamento
+      ou qualquer outro dado sensível.
+    </p>
+
+    <h2>3. Como usamos os dados</h2>
+    <ul>
+      <li><strong>Funcionamento do app:</strong> autenticação, exibição de tarefas, grupos e ranking.</li>
+      <li><strong>Notificações push:</strong> avisar membros do grupo quando uma tarefa é concluída
+          (apenas se o usuário autorizar notificações no dispositivo).</li>
+      <li><strong>Gamificação:</strong> calcular XP, nível e sequência de dias (streak).</li>
+    </ul>
+    <p>
+      Não usamos seus dados para publicidade, não os vendemos e não os compartilhamos
+      com terceiros, exceto os prestadores de serviço listados na seção 5.
+    </p>
+
+    <h2>4. Armazenamento e retenção</h2>
+    <ul>
+      <li>Dados armazenados em banco de dados PostgreSQL hospedado em servidor seguro.</li>
+      <li>Senhas armazenadas exclusivamente como hash bcrypt (fator 10). Não temos acesso à sua senha real.</li>
+      <li>Tokens JWT expiram em 15 minutos; refresh tokens expiram em 7 dias.</li>
+      <li>Tokens de push são removidos do servidor no momento do logout.</li>
+      <li>Você pode solicitar a exclusão de sua conta por e-mail; todos os dados serão removidos em até 30 dias.</li>
+    </ul>
+
+    <h2>5. Prestadores de serviço</h2>
+    <table>
+      <tr>
+        <th>Serviço</th>
+        <th>Finalidade</th>
+        <th>Política</th>
+      </tr>
+      <tr>
+        <td>Expo Push Notifications</td>
+        <td>Envio de notificações push</td>
+        <td><a href="https://expo.dev/privacy" target="_blank">expo.dev/privacy</a></td>
+      </tr>
+      <tr>
+        <td>Apple App Store</td>
+        <td>Distribuição iOS</td>
+        <td><a href="https://www.apple.com/legal/privacy" target="_blank">apple.com/legal/privacy</a></td>
+      </tr>
+      <tr>
+        <td>Google Play Store</td>
+        <td>Distribuição Android</td>
+        <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
+      </tr>
+    </table>
+
+    <h2>6. Segurança</h2>
+    <ul>
+      <li>Comunicação via HTTPS (TLS) entre app e servidor.</li>
+      <li>Senhas hasheadas com bcrypt — nunca armazenadas em texto puro.</li>
+      <li>Tokens de autenticação com curta validade e rotação automática.</li>
+      <li>Cabeçalhos HTTP de segurança (HSTS, X-Frame-Options, CSP, etc.).</li>
+      <li>Tokens de sessão armazenados no dispositivo via Keychain (iOS) / Keystore (Android).</li>
+      <li>Rate limiting de 120 requisições por minuto por IP.</li>
+    </ul>
+
+    <h2>7. Seus direitos (LGPD)</h2>
+    <p>Em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você tem direito a:</p>
+    <ul>
+      <li><strong>Acesso:</strong> solicitar quais dados temos sobre você.</li>
+      <li><strong>Correção:</strong> corrigir dados incorretos diretamente no perfil do aplicativo.</li>
+      <li><strong>Exclusão:</strong> solicitar a remoção de todos os seus dados.</li>
+      <li><strong>Portabilidade:</strong> solicitar exportação dos seus dados em formato legível.</li>
+      <li><strong>Revogação:</strong> desativar notificações push nas configurações do dispositivo a qualquer momento.</li>
+    </ul>
+
+    <h2>8. Crianças</h2>
+    <p>
+      O HomeXP não é direcionado a crianças menores de 13 anos. Não coletamos
+      intencionalmente dados de menores. Se acredita que coletamos dados de uma
+      criança, entre em contato para remoção imediata.
+    </p>
+
+    <h2>9. Alterações nesta política</h2>
+    <p>
+      Podemos atualizar esta política periodicamente. Notificaremos sobre mudanças
+      significativas por aviso no aplicativo. O uso continuado implica aceitação.
+    </p>
+
+    <h2>10. Contato</h2>
+    <div class="contact-card">
+      <strong>Matheus Carvalho</strong><br />
+      E-mail: <a href="mailto:matheuscarvalho.edu@gmail.com">matheuscarvalho.edu@gmail.com</a><br />
+      Aplicativo: HomeXP
+    </div>
+
+    <footer>
+      <p>Esta política está disponível em Português do Brasil e aplica-se a todos os usuários do HomeXP.</p>
+    </footer>
+  </div>
+</body>
+</html>
